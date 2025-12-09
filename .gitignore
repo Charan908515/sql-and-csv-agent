@@ -1,0 +1,5 @@
+.env
+__pycache__
+csv_files
+sql_files
+temp_uploads
